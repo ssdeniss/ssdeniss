@@ -211,8 +211,8 @@ def card(t, x, y, title, sub, chip, c, faded=False, hl=False):
 
 # ---------------------------------------------------------------- experience timeline
 EXPERIENCE = [
+    ("2025 — NOW", "Founder &amp; Lead Engineer", "MovesFlow", "My own SaaS for moving companies", "REMOTE", True),
     ("JAN 2025 — DEC 2026", "Senior Frontend Developer", "Urchin Systems", "Plextera microfrontends, AI widget", "CHIȘINĂU", False),
-    ("2025 — OCT 2026", "Full Stack Engineer", "MovesFlow", "SaaS for moving companies", "REMOTE", False),
     ("SEP 2022 — JAN 2025", "Full Stack Developer", "S&amp;T Mold", "Customs Service of Moldova, E-Bursa", "CHIȘINĂU", False),
     ("DEC 2021 — SEP 2022", "Frontend Developer", "Minicode", "Xpedite Permits, Mirri, Angro", "CHIȘINĂU", False),
     ("MAY 2020 — DEC 2021", "Frontend Developer", "Freelance", "Websites for clients on Habr", "REMOTE", False),
@@ -310,7 +310,7 @@ def knowledge(t, theme):
 
 # ---------------------------------------------------------------- selected projects
 PROJECTS = [
-    ("movesflow", "movesflow.it", "MovesFlow", ["Operations app for", "moving companies"], "MOVESFLOW"),
+    ("movesflow", "movesflow.it", "MovesFlow", ["Operations app for", "moving companies"], "FOUNDER"),
     ("plextera", "plextera.com", "Plextera", ["Workforce management and", "compliance platform"], "URCHIN"),
     ("frontiera", "Customs Service of Moldova", "FRONTIERA", ["Border-crossing information", "system with device integrations"], "S&amp;T · CUSTOMS"),
     ("ecustoms", "ecustoms.trade.gov.md", "Customs Portal", ["Public portal: taxes, parcel", "checks and MPay payments"], "S&amp;T · CUSTOMS"),
@@ -387,7 +387,7 @@ def footer(t):
 SECTIONS = [("about", "01", "About"), ("experience", "02", "Experience"), ("projects", "03", "Selected projects"),
             ("knowledge", "04", "Knowledge"), ("beyond", "05", "Beyond code"), ("work", "06", "MovesFlow"),
             ("contact", "07", "Elsewhere")]
-VERSION = "v12"
+VERSION = "v13"
 
 if __name__ == "__main__":
     for name, t in THEMES.items():
