@@ -28,7 +28,7 @@ Until December 2026 I was a **Senior Frontend Developer at Urchin Systems**, whe
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.v14.svg">
-  <img alt="Experience: Lead Engineer at MovesFlow (2025 to now); Senior Frontend Developer at Urchin Systems (Jan 2025 to Dec 2026); Full Stack Developer at S&amp;T Mold (Sep 2022 to Jan 2025); Frontend Developer at Minicode (Dec 2021 to Sep 2022); freelance Frontend Developer (May 2020 to Dec 2021)" src="./assets/experience-light.v14.svg" width="100%">
+  <img alt="Experience: Senior Frontend Developer at Urchin Systems (Jan 2025 to Dec 2026); Lead Engineer at MovesFlow (Dec 2025 to Oct 2026); Full Stack Developer at S&amp;T Mold (Sep 2022 to Jan 2025); Frontend Developer at Minicode (Dec 2021 to Sep 2022); freelance Frontend Developer (May 2020 to Dec 2021)" src="./assets/experience-light.v14.svg" width="100%">
 </picture>
 
 <br/><br/>
@@ -108,7 +108,7 @@ Until December 2026 I was a **Senior Frontend Developer at Urchin Systems**, whe
   <img alt="06 MovesFlow" src="./assets/label-work-light.v14.svg" width="100%">
 </picture>
 
-**[MovesFlow](https://movesflow.it)** is a B2B SaaS for moving companies, covering orders, quotes, dispatch, crews, fleet and invoicing. Since 2025 I've been its Lead Engineer, building it end to end: a React and TypeScript web app, a Spring Boot API on PostgreSQL and a React Native mobile app.
+**[MovesFlow](https://movesflow.it)** is a B2B SaaS for moving companies, covering orders, quotes, dispatch, crews, fleet and invoicing. From December 2025 to October 2026 I was its Lead Engineer, building it end to end: a React and TypeScript web app, a Spring Boot API on PostgreSQL and a React Native mobile app.
 
 <a href="https://movesflow.it">
 <picture>

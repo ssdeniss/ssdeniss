@@ -211,8 +211,8 @@ def card(t, x, y, title, sub, chip, c, faded=False, hl=False):
 
 # ---------------------------------------------------------------- experience timeline
 EXPERIENCE = [
-    ("2025 — NOW", "Lead Engineer", "MovesFlow", "SaaS for moving companies", "REMOTE", True),
     ("JAN 2025 — DEC 2026", "Senior Frontend Developer", "Urchin Systems", "Plextera microfrontends, AI widget", "CHIȘINĂU", False),
+    ("DEC 2025 — OCT 2026", "Lead Engineer", "MovesFlow", "SaaS for moving companies", "REMOTE", False),
     ("SEP 2022 — JAN 2025", "Full Stack Developer", "S&amp;T Mold", "Customs Service of Moldova, E-Bursa", "CHIȘINĂU", False),
     ("DEC 2021 — SEP 2022", "Frontend Developer", "Minicode", "Xpedite Permits, Mirri, Angro", "CHIȘINĂU", False),
     ("MAY 2020 — DEC 2021", "Frontend Developer", "Freelance", "Websites for clients on Habr", "REMOTE", False),
